@@ -1,0 +1,205 @@
+/* Main app */
+.stApp {
+    background: #0b0f19;
+}
+
+/* Main content */
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+/* Main title */
+h1 {
+    font-size: 42px !important;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+/* Section headings */
+h2 {
+    font-size: 28px !important;
+    font-weight: 750 !important;
+    margin-top: 35px !important;
+}
+
+h3 {
+    font-size: 22px !important;
+    font-weight: 700 !important;
+}
+
+/* Text boxes */
+textarea {
+    border-radius: 14px !important;
+    border: 1px solid #343a4a !important;
+    background: #171b27 !important;
+    color: white !important;
+    font-size: 15px !important;
+    padding: 16px !important;
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 10px;
+    border: 1px solid #3d4658;
+    background: #171d2b;
+    color: white;
+    font-weight: 650;
+    padding: 10px 20px;
+}
+
+.stButton > button:hover {
+    border-color: #6ea8ff;
+    background: #20283a;
+}
+
+/* File uploader */
+[data-testid="stFileUploader"] {
+    background: #151a26;
+    border: 1px dashed #46516a;
+    border-radius: 14px;
+    padding: 10px;
+}
+
+/* Alerts / result boxes */
+[data-testid="stAlert"] {
+    border-radius: 14px;
+}
+
+/* Images */
+img {
+    border-radius: 14px;
+}
+
+/* Horizontal line */
+hr {
+    border-color: #252b38;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #101522;
+}
+/* =========================================================
+   PROJECT HEADER
+   ========================================================= */
+
+.project-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 800;
+    margin: 25px 0 35px 0;
+    letter-spacing: -1px;
+}
+
+
+/* =========================================================
+   WELCOME CARD
+   ========================================================= */
+
+.welcome-card {
+    background: #111827;
+    border: 1px solid #273247;
+    border-radius: 18px;
+    padding: 28px;
+    margin: 10px 0 18px 0;
+}
+
+.welcome-title {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.welcome-text {
+    color: #aeb8c8;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.feature-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #171d2b;
+    border: 1px solid #293448;
+    border-radius: 13px;
+    padding: 16px;
+}
+
+.feature-icon {
+    font-size: 26px;
+}
+
+.feature-box b {
+    display: block;
+    font-size: 15px;
+}
+
+.feature-box small {
+    display: block;
+    color: #8e99aa;
+    margin-top: 4px;
+}
+
+.internship-box {
+    background: #142b45;
+    border: 1px solid #23466b;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin-bottom: 28px;
+    color: #70b7ff;
+    font-weight: 600;
+}
+/* =========================================================
+   ABOUT PAGE
+   ========================================================= */
+
+.about-header {
+    text-align: center;
+    padding: 30px 20px 35px 20px;
+    margin-bottom: 20px;
+}
+
+.about-icon {
+    font-size: 48px;
+    margin-bottom: 8px;
+}
+
+.about-title {
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.about-subtitle {
+    color: #9da8ba;
+    font-size: 17px;
+    margin-top: 8px;
+}
+
+.project-footer {
+    text-align: center;
+    margin-top: 60px;
+    padding: 25px;
+    background: #111827;
+    border: 1px solid #273247;
+    border-radius: 16px;
+    color: #9da8ba;
+}
+
+.project-footer b {
+    color: white;
+    font-size: 16px;
+}
+
+.project-footer span {
+    font-size: 14px;
+}
